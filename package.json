@@ -1,0 +1,12 @@
+{
+  "name": "hub-dashboard",
+  "version": "1.0.0",
+  "description": "Central hub for HTML projects",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.2"
+  }
+}
